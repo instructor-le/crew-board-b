@@ -24,7 +24,9 @@ class CrewMember:
     #  Keep it inside the class.
     #  Line it up with show_skill above.
     # ========================================================
-
+    # Says what I want to be able to create a basic game with python after this program.
+    def dream_project_thalia(self):
+        print(f"{self.name} wants to build a basic game with Python after this program.")
     # ========================================================
     #  ADD YOUR METHOD ABOVE THIS LINE
     # ========================================================
@@ -47,7 +49,11 @@ if __name__ == "__main__":
     # ========================================================
     #  ADD YOUR OBJECT AND YOUR METHOD CALL BELOW THIS LINE
     # ========================================================
-
+    thalia = CrewMember("Thalia", "San Leandro", "learning Python")
+    thalia.introduce()
+    thalia.show_skill()
+    thalia.dream_project_thalia()
+    print()
     # ========================================================
     #  ADD YOUR OBJECT AND YOUR METHOD CALL ABOVE THIS LINE
     # ========================================================
