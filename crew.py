@@ -21,6 +21,9 @@ class CrewMember:
 
     # ========================================================
     #  ADD YOUR METHOD BELOW THIS LINE
+    # Says what I want to build after this program
+    def dream_project_may(self):
+        print(f"{self.name} wants to build a budgeting app.")
     #  Keep it inside the class.
     #  Line it up with show_skill above.
     # ========================================================
@@ -47,7 +50,10 @@ if __name__ == "__main__":
     # ========================================================
     #  ADD YOUR OBJECT AND YOUR METHOD CALL BELOW THIS LINE
     # ========================================================
-
+    may = CrewMember("May", "Oakland", "learning classes")
+    may.introduce()
+    may.dream_project_may()
+    print()
     # ========================================================
     #  ADD YOUR OBJECT AND YOUR METHOD CALL ABOVE THIS LINE
     # ========================================================
