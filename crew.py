@@ -24,6 +24,8 @@ class CrewMember:
     #  Keep it inside the class.
     #  Line it up with show_skill above.
     # ========================================================
+    def dream_project_xiaopeng(self):
+        print(f"{self.name} is learning python")
     def dream_project_kenneth(self):
         print(f"{self.name} wants to build a book resale app.")
     # ========================================================
@@ -48,6 +50,9 @@ if __name__ == "__main__":
     # ========================================================
     #  ADD YOUR OBJECT AND YOUR METHOD CALL BELOW THIS LINE
     # ========================================================
+    xiaopeng = CrewMember("xiaopeng","Oakland","learning")
+    xiaopeng.introduce()
+    xiaopeng.dream_project_xiaopeng()
     kenneth = CrewMember("Kenneth", "Oakland", "learning classes")
     kenneth.introduce()
     kenneth.dream_project_kenneth()
