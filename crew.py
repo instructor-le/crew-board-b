@@ -21,9 +21,14 @@ class CrewMember:
 
     # ========================================================
     #  ADD YOUR METHOD BELOW THIS LINE
+
+    def dream_project_vincent(self):
+        print("I want to build a video game.")
+
     #  Keep it inside the class.
     #  Line it up with show_skill above.
     # ========================================================
+
 
     # ========================================================
     #  ADD YOUR METHOD ABOVE THIS LINE
@@ -39,9 +44,9 @@ if __name__ == "__main__":
     print("=== HACK THE HOOD CREW BOARD ===")
     print()
 
-    jordan = CrewMember("Jordan", "Oakland", "teaching Python")
-    jordan.introduce()
-    jordan.show_skill()
+    vincent = CrewMember("Vincent", "Oakland", "teaching Python")
+    vincent.introduce()
+    vincent.show_skill()
     print()
 
     # ========================================================
