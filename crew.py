@@ -44,6 +44,7 @@ if __name__ == "__main__":
     bao = CrewMember("Bao", "Oakland", "Business Adnministration")
     bao.introduce()
     bao.show_skill()
+    bao.bao()
     print()
 
     jordan = CrewMember("Jordan", "Oakland", "teaching Python")
