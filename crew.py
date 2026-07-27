@@ -24,7 +24,11 @@ class CrewMember:
     #  Keep it inside the class.
     #  Line it up with show_skill above.
     # ========================================================
-
+    """
+    my method printing a self argument
+    """
+    def bao(self):
+        print(f'{self.name} would like to work on some accounting software(?)')
     # ========================================================
     #  ADD YOUR METHOD ABOVE THIS LINE
     # ========================================================
@@ -37,6 +41,10 @@ class CrewMember:
 if __name__ == "__main__":
 
     print("=== HACK THE HOOD CREW BOARD ===")
+    bao = CrewMember("Bao", "Oakland", "Business Adnministration")
+    bao.introduce()
+    bao.show_skill()
+    bao.bao()
     print()
 
     jordan = CrewMember("Jordan", "Oakland", "teaching Python")
