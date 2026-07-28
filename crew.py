@@ -24,7 +24,9 @@ class CrewMember:
     #  Keep it inside the class.
     #  Line it up with show_skill above.
     # ========================================================
-
+# Says what I want to build after this program
+    def dream_project_alex(self):
+        print(f"{self.name} wants to build a site where I can support people.")
     # ========================================================
     #  ADD YOUR METHOD ABOVE THIS LINE
     # ========================================================
@@ -47,9 +49,12 @@ if __name__ == "__main__":
     # ========================================================
     #  ADD YOUR OBJECT AND YOUR METHOD CALL BELOW THIS LINE
     # ========================================================
-
+alex = CrewMember("Alex", "Oakland", "my communication skills")
+alex.introduce()
+alex.dream_project_alex()
+print()
     # ========================================================
     #  ADD YOUR OBJECT AND YOUR METHOD CALL ABOVE THIS LINE
     # ========================================================
 
-    print("=== END OF BOARD ===")
+print("=== END OF BOARD ===")
