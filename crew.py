@@ -28,6 +28,8 @@ class CrewMember:
         print(f"{self.name} is learning python")
     def dream_project_kenneth(self):
         print(f"{self.name} wants to build a book resale app.")
+    def dream_project_aiden(self):
+        print(f"{self.name} wants to build a note-taking app.")
     # ========================================================
     #  ADD YOUR METHOD ABOVE THIS LINE
     # ========================================================
@@ -56,6 +58,9 @@ if __name__ == "__main__":
     kenneth = CrewMember("Kenneth", "Oakland", "learning classes")
     kenneth.introduce()
     kenneth.dream_project_kenneth()
+    aiden = CrewMember("Aiden", "Oakland", "learning Python")
+    aiden.introduce()
+    aiden.dream_project_aiden()
     print()
     # ========================================================
     #  ADD YOUR OBJECT AND YOUR METHOD CALL ABOVE THIS LINE
